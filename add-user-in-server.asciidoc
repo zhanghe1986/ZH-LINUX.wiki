@@ -1,0 +1,8 @@
+1. adduser username
+
+2. vi /etc/sudoers    控制新用户管理员权限
+   root    ALL=(ALL:ALL) ALL
+   添加这一行: username   ALL=(ALL:ALL) ALL
+   wq!  强制保存退出
+
+3. awk -F':' '{print $1}' /etc/passwd   查看所有用户信息
